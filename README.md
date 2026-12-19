@@ -27,8 +27,8 @@ Use esta opção em servidores **Linux Debian 12 ou 13**.
 ### 1. Baixar o agente
 
 ```bash
-  curl -Lo /usr/local/bin/arch-agent \
- https://github.com/arch-software1/arch-agent-public/releases/download/v0.1.24/arch-
+curl -fLo /usr/local/bin/arch-agent \
+  https://agente.archolt.com.br/dist/arch-agent
 
 chmod +x /usr/local/bin/arch-agent
 ```
