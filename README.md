@@ -45,7 +45,7 @@ O agente exibe um banner com um **código** de registro. Para confirmar:
 2. Acesse `https://app.archolt.com.br/agents`
 3. Insira o **código** exibido no terminal
 
-Você tem **60 minutos** para inserir o código. Se expirar, execute `arch-agent register` novamente.
+O código vale por **60 minutos**, mas o agente aguarda a confirmação por apenas **2 minutos** e depois encerra. Se isso acontecer, você ainda pode inserir o código na plataforma e seguir para o próximo passo. Se o código expirar, execute `arch-agent register` novamente.
 
 Aguarde até ver a mensagem:
 
@@ -124,7 +124,7 @@ Na primeira execução, o agente exibe um banner como este:
 2. Acesse `https://app.archolt.com.br/agents`
 3. Insira o **código** exibido no banner
 
-O agente verifica a confirmação automaticamente a cada 5 segundos. Você tem **60 minutos** para inserir o código antes de expirar.
+O agente verifica a confirmação automaticamente a cada 5 segundos, por até **2 minutos**. Depois disso, o container reinicia e exibe um novo código; use sempre o mais recente.
 
 Após a confirmação, você verá:
 
@@ -200,7 +200,7 @@ Aguarde alguns segundos e verifique se o servidor tem acesso à internet.
 Execute o comando de instalação de dependências do início deste guia e tente novamente.
 
 **O agente para após reiniciar o servidor**
-Use a opção Docker Compose com `restart: unless-stopped`, ou configure o systemd conforme indicado acima.
+Use a opção Docker Compose com `restart: unless-stopped`, ou configure o supervisor conforme indicado acima.
 
 ---
 
